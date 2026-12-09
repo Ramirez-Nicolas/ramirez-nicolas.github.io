@@ -768,3 +768,24 @@ header.hero.position-fixed {
   min-height: 100%;
   padding-bottom: 32px;
 }
+
+/* Mobile menu: let the menu panel itself scroll, all the way to the bottom */
+.offcanvas-body header.hero.position-fixed {
+  position: static !important;
+  height: auto;
+  overflow: visible;
+}
+.offcanvas-body {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  background-color: var(--dark-color);
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
+.offcanvas-body .container.hero-container {
+  min-height: 0;
+}
+@supports (height: 100dvh) {
+  .hero-sidebar header.hero.position-fixed {
+    height: 100dvh;
+  }
+}
