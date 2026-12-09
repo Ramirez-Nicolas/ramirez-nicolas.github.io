@@ -754,3 +754,17 @@ team section style start
   color: var(--accent-color);
   text-decoration: underline;
 }
+
+/* Sidebar: scrollable when taller than the screen */
+header.hero.position-fixed {
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}
+.container.hero-container {
+  height: auto;
+  min-height: 100%;
+  padding-bottom: 32px;
+}
